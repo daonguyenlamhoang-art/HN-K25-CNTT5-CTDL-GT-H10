@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên: Đào Nguyễn Lâm Hoàng
 - **Lớp: CNTT5
-- **Link repository: https://github.com/daonguyenlamhoang-art/HN-K25-CNTT5-CTDL-GT-H10
+- **Link repository: 
 - **Hệ điều hành (Windows/macOS): Windows
 - **Phiên bản Python (gõ `python --version`):** Python 3.12.10
 
